@@ -5,9 +5,13 @@
   </picture>
 </a>
 
+<div align="center">
+
 I'm a full stack developer from Türkiye. I have been building plugins and systems for Minecraft servers since 2014, and I have worked at [Baso Network](https://baso.network/) since the beginning of 2026. At [Echo](https://echoshop.us/), I develop the web platform behind its automation software in TypeScript. I also design and build my own Windows apps in Rust.
 
 Outside of software, I have been interested in [astrophysics](https://en.wikipedia.org/wiki/Astrophysics) and [theoretical physics](https://en.wikipedia.org/wiki/Theoretical_physics) for 8 years. You can find more about my work on [kayera.tech](https://kayera.tech/).
+
+</div>
 
 ## Projects
 
