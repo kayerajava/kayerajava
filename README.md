@@ -1,7 +1,7 @@
 <a href="https://kayera.tech/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/top-dark.svg">
-    <img src="assets/top-light.svg" alt="Kayera, kayera@proton.me. 12+ years of experience, 200+ projects, 30+ clients, 100,000+ players reached" width="100%">
+    <img src="assets/top-light.svg" alt="Kayera, kayera@proton.me. 12+ years of experience, 200+ projects, 30+ clients, 100,000+ players reached. 1,044 contributions this year, 87 repositories, 4 open source projects" width="100%">
   </picture>
 </a>
 
