@@ -46,9 +46,10 @@ I build Minecraft server systems and web platforms for companies, and run my own
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kayerajava&background=00000000&border=3d444d&stroke=3d444d&ring=5ec4d4&fire=5ec4d4&currStreakLabel=5ec4d4&sideNums=d1d7e0&currStreakNum=d1d7e0&sideLabels=9198a1&dates=9198a1&border_radius=10"><img width="53%" src="https://streak-stats.demolab.com/?user=kayerajava&background=00000000&border=d1d9e0&stroke=d1d9e0&ring=0e7490&fire=0e7490&currStreakLabel=0e7490&sideNums=1f2328&currStreakNum=1f2328&sideLabels=59636e&dates=59636e&border_radius=10" alt="Contribution streak"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kayerajava&layout=compact&langs_count=8&hide=css%2Chtml&bg_color=00000000&title_color=5ec4d4&text_color=d1d7e0&border_color=3d444d&border_radius=10"><img width="44.5%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kayerajava&layout=compact&langs_count=8&hide=css%2Chtml&bg_color=00000000&title_color=0e7490&text_color=1f2328&border_color=d1d9e0&border_radius=10" alt="Most used languages"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img width="44.5%" src="assets/languages-light.svg" alt="Languages across 87 repositories: Java 52.3%, TypeScript 29.0%, JavaScript 6.6%, Rust 4.1%, HTML 2.4%, other 5.6%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kayerajava&bg_color=00000000&color=d1d7e0&title_color=5ec4d4&line=5ec4d4&point=ffffff&area=true&area_color=5ec4d4&hide_border=true&radius=10"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kayerajava&bg_color=00000000&color=1f2328&title_color=0e7490&line=0e7490&point=1f2328&area=true&area_color=0e7490&hide_border=true&radius=10" alt="Contribution graph of the last month"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/summary-dark.svg"><img width="63%" src="assets/summary-light.svg" alt="Contributions per month over the last year"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><img width="35.5%" src="assets/radar-light.svg" alt="Commits, issues, pull requests, reviews and repositories"></picture>
 </p>
