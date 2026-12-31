@@ -1,17 +1,18 @@
 <a href="https://kayera.tech/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" alt="Kayera. Sic itur ad astra" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/top-dark.svg">
+    <img src="assets/top-light.svg" alt="Kayera, full stack developer. 12+ years of experience, 200+ projects, 30+ clients, 100,000+ players reached" width="100%">
   </picture>
 </a>
 
-<div align="center">
+I build Minecraft server systems and web platforms for companies, and run my own analytics product.
 
-I'm a full stack developer from Türkiye. I have been building plugins and systems for Minecraft servers since 2014, and I have worked at [Baso Network](https://baso.network/) since the beginning of 2026. At [Echo](https://echoshop.us/), I develop the web platform behind its automation software in TypeScript. I also design and build my own Windows apps in Rust.
+[kayera.tech](https://kayera.tech/) · [LinkedIn](https://linkedin.com/in/kayera) · [Discord](https://discord.com/users/785587374918074418)
 
-Outside of software, I have been interested in [astrophysics](https://en.wikipedia.org/wiki/Astrophysics) and [theoretical physics](https://en.wikipedia.org/wiki/Theoretical_physics) for 8 years. You can find more about my work on [kayera.tech](https://kayera.tech/).
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img src="assets/timeline-light.svg" alt="2014: first Minecraft server plugins. 2024: open source, ViaFabricPlus then Grim. 2026: developer at Baso Network. 2026: full stack developer at Echo." width="100%">
+</picture>
 
 ## Projects
 
